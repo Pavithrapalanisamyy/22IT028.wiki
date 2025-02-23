@@ -45,4 +45,7 @@ Steps to commit:
 * Git log
 ![image](https://github.com/user-attachments/assets/c3965212-acfd-4bf4-8f58-342948abe63d)
 
+*  Git branch
+![image](https://github.com/user-attachments/assets/f8b276b0-f517-42e6-82ef-25760d3fad47)
 
+Git push
