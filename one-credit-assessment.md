@@ -27,6 +27,7 @@ Steps to commit:
 ![image](https://github.com/user-attachments/assets/48641f12-d6c9-404d-899f-167a56f8c2a0)
 
 
+git commit
 ![image](https://github.com/user-attachments/assets/a6bd891a-0075-44eb-a56b-1a2396af3ce7)
 
 ![image](https://github.com/user-attachments/assets/ab0d583c-125a-4735-adb2-6db47e664405)
