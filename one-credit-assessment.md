@@ -1,36 +1,44 @@
- Git Installation:
+ ******Git Installation:******
 
 `git --version`
 
 ![image](https://github.com/user-attachments/assets/252efd88-c86a-4635-90e4-d2ddde4bb17d)
 
  Git:
- open source distributed system(vcs)
+ open source distributed system(vcs),
  source code management tool(scm)
 
- Three stages:
- modified
- stage
- committed
+** **Three stages:****
 
-Steps to commit:
- git add
- <file_name>
- git commit
- <m "message">
- git push
- <branch_name>
+* modified
+* stage
+* committed
+
+****Steps to commit:****
+
+ Git add
+ 
+<file_name>
+
+ Git commit
+ 
+<m "message">
+
+ Git push
+ 
+<branch_name>
 
 
- Changing normal folder into Git Repository:
+**** **Changing normal folder into Git Repository:******
 
 ![image](https://github.com/user-attachments/assets/48641f12-d6c9-404d-899f-167a56f8c2a0)
 
+********Git add********
 
-git add
+
 ![image](https://github.com/user-attachments/assets/a6bd891a-0075-44eb-a56b-1a2396af3ce7)
 
-Git commit
+********Git commit********
 
 ![image](https://github.com/user-attachments/assets/ab0d583c-125a-4735-adb2-6db47e664405)
 
