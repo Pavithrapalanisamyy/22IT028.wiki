@@ -2,5 +2,5 @@
 
   `git --version`
 
-![image](https://github.com/user-attachments/assets/56f8361a-2cb4-4eaa-beb4-531e869029f8)
+![image](https://github.com/user-attachments/assets/252efd88-c86a-4635-90e4-d2ddde4bb17d)
 
