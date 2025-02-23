@@ -16,17 +16,17 @@ Three stages:
 
 Steps to commit:
 
- Git add
+   Git add
  
-<file_name>
+   <file_name>
 
- Git commit
+   Git commit
  
-<m "message">
+   <m "message">
 
- Git push
+   Git push
  
-<branch_name>
+   <branch_name>
 
 
 * Changing normal folder into Git Repository:
@@ -48,4 +48,5 @@ Steps to commit:
 *  Git branch
 ![image](https://github.com/user-attachments/assets/f8b276b0-f517-42e6-82ef-25760d3fad47)
 
-Git push
+* Git push
+![image](https://github.com/user-attachments/assets/b23ba054-ae10-4555-88da-e9c8b354c8ed)
