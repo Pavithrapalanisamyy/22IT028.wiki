@@ -1,4 +1,4 @@
-  Git Installation:
+ Git Installation:
 
   `git --version`
 
