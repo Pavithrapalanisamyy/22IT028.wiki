@@ -32,7 +32,7 @@
 
 ![image](https://github.com/user-attachments/assets/6a8640b5-0daa-4d18-9a8a-65b917b0da39)
 
-**Docker container id**
+**Docker rm <Cont_id>**
 
 ![image](https://github.com/user-attachments/assets/e4be2776-ab54-4ee2-a558-41ab0bf760ee)
 
