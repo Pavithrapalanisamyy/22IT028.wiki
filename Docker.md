@@ -52,5 +52,5 @@
 
 **Docker ps**
 
-![image](https://github.com/user-attachments/assets/efaa0b62-93d9-45a2-8918-7fe4f91c578c)
+![image](https://github.com/user-attachments/assets/bd9ba8bb-323b-4aef-a77b-bed200530213)
 
