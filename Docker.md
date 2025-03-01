@@ -58,11 +58,11 @@
 
 ![image](https://github.com/user-attachments/assets/58c717aa-1c98-4a8b-940a-b697b79cc820)
 
-Changing localhost port
+**Changing localhost port**
 
--p host_port:container_port
+**-p host_port:container_port**
 
--p 28:80
+**-p 28:80**
 
 ![image](https://github.com/user-attachments/assets/09ddfd8c-45d1-4744-99b3-50d486ec4d57)
 
