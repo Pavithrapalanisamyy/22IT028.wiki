@@ -1,13 +1,17 @@
-Docker version
+**Docker version**
 ![image](https://github.com/user-attachments/assets/126da3d3-f745-433c-a950-166dee1c72dc)
 
-Docker image
+**Docker image**
 
 ![image](https://github.com/user-attachments/assets/b0c273b1-67e9-478c-94ce-8f6b8440988e)
 
-Docker pull
+**Docker pull**
 ![image](https://github.com/user-attachments/assets/04007ee5-fa54-40a4-8418-6afe5e6b28b3)
 
-Docker images
+**Docker images**
 
 ![image](https://github.com/user-attachments/assets/ec2d7409-b63c-4490-b5be-2eb42e44cb4e)
+
+**Docker pull hello-world**
+
+![image](https://github.com/user-attachments/assets/245bcb79-dc1d-4efb-8054-94f2f9d7096f)
