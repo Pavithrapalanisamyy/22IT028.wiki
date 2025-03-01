@@ -60,8 +60,10 @@
 
 Changing localhost port
 -p host_port:container_port
+
 -p 28:80
 
 ![image](https://github.com/user-attachments/assets/09ddfd8c-45d1-4744-99b3-50d486ec4d57)
 
+![image](https://github.com/user-attachments/assets/841a6040-5cce-421b-956a-1fdcfde243e3)
 
