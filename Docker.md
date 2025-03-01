@@ -36,4 +36,16 @@
 
 ![image](https://github.com/user-attachments/assets/e4be2776-ab54-4ee2-a558-41ab0bf760ee)
 
+**Docker pull images**
+
+![image](https://github.com/user-attachments/assets/930a142a-560c-40cb-b965-9ae5c378c1ec)
+
+**Docker image ls or docker images**
+
+![image](https://github.com/user-attachments/assets/1dde084d-496b-4e85-9df6-cadab0891cda)
+
+Docker run
+
+![image](https://github.com/user-attachments/assets/9c7c885f-3543-4b8c-be45-b2f53a48cc13)
+
 
