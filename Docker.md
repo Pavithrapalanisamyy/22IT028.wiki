@@ -68,3 +68,11 @@
 
 ![image](https://github.com/user-attachments/assets/841a6040-5cce-421b-956a-1fdcfde243e3)
 
+**Docker login**
+
+![image](https://github.com/user-attachments/assets/8219585d-f3ea-47d9-80ec-5f4a049b992c)
+
+**Docker logout**
+
+![image](https://github.com/user-attachments/assets/752e8205-2e36-45f2-8a02-b25c277fb645)
+
