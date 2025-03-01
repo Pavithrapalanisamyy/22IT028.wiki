@@ -8,6 +8,6 @@ Docker image
 Docker pull
 ![image](https://github.com/user-attachments/assets/04007ee5-fa54-40a4-8418-6afe5e6b28b3)
 
-Docker
+Docker images
 
 ![image](https://github.com/user-attachments/assets/ec2d7409-b63c-4490-b5be-2eb42e44cb4e)
