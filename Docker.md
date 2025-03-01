@@ -15,3 +15,8 @@
 **Docker pull hello-world**
 
 ![image](https://github.com/user-attachments/assets/245bcb79-dc1d-4efb-8054-94f2f9d7096f)
+
+**Docker Delete**
+
+![image](https://github.com/user-attachments/assets/6647c4b3-e2d9-4f90-9c25-069b96da4500)
+
