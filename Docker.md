@@ -20,3 +20,8 @@
 
 ![image](https://github.com/user-attachments/assets/6647c4b3-e2d9-4f90-9c25-069b96da4500)
 
+**Docker run**
+
+![image](https://github.com/user-attachments/assets/c62371fb-6344-43d4-b7b2-ff43bf11da41)
+
+
