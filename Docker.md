@@ -44,8 +44,13 @@
 
 ![image](https://github.com/user-attachments/assets/1dde084d-496b-4e85-9df6-cadab0891cda)
 
-Docker run
+**Docker run**
 
 ![image](https://github.com/user-attachments/assets/9c7c885f-3543-4b8c-be45-b2f53a48cc13)
 
+![image](https://github.com/user-attachments/assets/2b951deb-d155-4569-9ab8-f19ef1fc1820)
+
+**Docker ps**
+
+![image](https://github.com/user-attachments/assets/efaa0b62-93d9-45a2-8918-7fe4f91c578c)
 
