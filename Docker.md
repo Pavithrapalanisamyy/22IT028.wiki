@@ -54,11 +54,12 @@
 
 ![image](https://github.com/user-attachments/assets/bd9ba8bb-323b-4aef-a77b-bed200530213)
 
-**Docker port** -p
+**Docker -p post,publish**
 
 ![image](https://github.com/user-attachments/assets/58c717aa-1c98-4a8b-940a-b697b79cc820)
 
 Changing localhost port
+
 -p host_port:container_port
 
 -p 28:80
