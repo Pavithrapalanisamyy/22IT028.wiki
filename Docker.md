@@ -16,6 +16,10 @@
 
 ![image](https://github.com/user-attachments/assets/245bcb79-dc1d-4efb-8054-94f2f9d7096f)
 
+Docker images
+![image](https://github.com/user-attachments/assets/a908fb20-b67d-4b11-b706-6553d7b7e9e1)
+
+
 **Docker Delete**
 
 ![image](https://github.com/user-attachments/assets/6647c4b3-e2d9-4f90-9c25-069b96da4500)
