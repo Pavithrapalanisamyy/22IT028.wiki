@@ -86,8 +86,16 @@ Docker images
 **Day 3**
 ![image](https://github.com/user-attachments/assets/611c04bf-c7bb-4f57-ba43-5881605d493b)
 
+**Docker images**
+
+![image](https://github.com/user-attachments/assets/08f81921-4268-4049-8651-75165779c749)
+
+
 **Docker login**
 
 ![image](https://github.com/user-attachments/assets/c6926e91-2330-4dff-bbba-4b7041d2db5d)
 
+**Docker push**
+
+![image](https://github.com/user-attachments/assets/169ddf20-c787-40f8-95dc-e54571424692)
 
