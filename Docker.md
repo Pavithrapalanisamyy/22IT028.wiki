@@ -105,7 +105,7 @@ Docker images
 
 ![image](https://github.com/user-attachments/assets/73720a0a-a265-4aab-bb06-71fb654fe0db)
 
-![image](https://github.com/user-attachments/assets/5f6e496d-623a-4a36-9ec1-b1ff3845da42)
+![image](https://github.com/user-attachments/assets/f8f8e079-b11a-4aa1-aa23-2a30a60c1f4f)
 
 
 
